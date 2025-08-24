@@ -1,0 +1,15 @@
+{
+  "chunks_100_csv": "/group_102_output/index/chunks_100.csv",
+  "chunks_400_csv": "/group_102_output/index/chunks_400.csv",
+  "dense_100": "/group_102_output/index/dense_100.npy",
+  "dense_400": "/group_102_output/index/dense_400.npy",
+  "bm25_100": "/group_102_output/index/bm25_100.pkl",
+  "bm25_400": "/group_102_output/index/bm25_400.pkl",
+  "tfidf_100": "/group_102_output/index/tfidf_100.pkl",
+  "tfidf_400": "/group_102_output/index/tfidf_400.pkl",
+  "tfidf_fallback_100": null,
+  "tfidf_fallback_400": null,
+  "nn_index_100": null,
+  "nn_index_400": null,
+  "faiss_used": "true"
+}
